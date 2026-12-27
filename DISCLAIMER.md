@@ -35,7 +35,7 @@
 
 **§10 Keine moralische Position.** Kein Inhalt stellt ein moralisches Urteil, eine ethische Vorschrift oder eine philosophische Position darüber dar, was moralisch richtig oder falsch ist.
 
-**§11 Akademische und Forschungszwecke.** Alle Inhalte dienen ausschließlich dem akademischen Diskurs, der wissenschaftlichen Forschung, der wissenschaftlichen Kommunikation und Bildungszwecken innerhalb der Forschungsgemeinschaft. Kein kommerzielles Produkt oder Dienstleistung.
+**§11 Akademische und Forschungszwecke.** Alle Inhalte dienen ausschließlich dem akademischen Diskurs, der wissenschaftlichen Forschung, der wissenschaftlichen Kommunikation und Bildungszwecken innerhalb der Forschungsgemeinschaft. 
 
 **§12 KI-Unterstützungsoffenlegung.** Inhalte wurden mit Unterstützung von KI-Systemen entwickelt (einschließlich großer Sprachmodelle). Der Autor nutzte KI-Werkzeuge als Forschungsinstrumente. KI-generierte Inhalte wurden vom menschlichen Autor überprüft, validiert, bearbeitet und kuratiert.
 
@@ -47,9 +47,9 @@
 
 **§16 Kein professioneller Service.** Kein Inhalt stellt einen professionellen Service, ein Beratungsengagement, einen Coaching-Service, ein Trainingsprogramm oder ein Workshop-Angebot dar. Open-Access-Forschung, keine Dienstleistung.
 
-**§17 Kein Angebot.** Kein Inhalt stellt ein kommerzielles Angebot, einen Geschäftsvorschlag, ein Serviceangebot, eine Produkteinführung oder ein Verkaufsgespräch dar. Forschungsveröffentlichung, keine kommerzielle Kommunikation.
+**§17 Kein Angebot.** Kein Inhalt stellt ein kommerzielles Angebot, einen Geschäftsvorschlag, ein Serviceangebot, eine Produkteinführung oder ein Verkaufsgespräch dar. Forschungsveröffentlichung.
 
-**§18 Kein kommerzielles Produkt.** Das Neomanitai-Framework ist kein kommerzielles Produkt. Keine Software zum Verkauf, keine Plattform, kein Werkzeug, keine Anwendung, kein Dienst zum Verkauf. Veröffentlichtes akademisches Forschungsframework unter Creative-Commons-Lizenz.
+**§18 Forschungsrahmen.** Das Neomanitai-Framework ist ein veröffentlichtes akademisches Forschungsframework unter Creative-Commons-Lizenz.
 
 **§19 Empirische Aussagen unter Begutachtungsvorbehalt.** Alle empirischen Aussagen, Forschungshypothesen und vorgeschlagenen Frameworks geben den aktuellen Stand der Forschung wieder. Sie sind als testbare, falsifizierbare Propositionen formuliert, die der Begutachtung, Replikation, Revision und möglichen Widerlegung unterliegen. Kein Anspruch auf absolute Wahrheit, Vollständigkeit oder Endgültigkeit.
 
@@ -91,7 +91,7 @@
 
 **§10 No Moral Position.** No content constitutes a moral judgment, ethical prescription, or philosophical position about what is morally right or wrong.
 
-**§11 Academic and Research Purposes.** All content is intended exclusively for academic discourse, scientific research, scholarly communication, and educational purposes within the research community. Not a commercial product or service.
+**§11 Academic and Research Purposes.** All content is intended exclusively for academic discourse, scientific research, scholarly communication, and educational purposes within the research community.
 
 **§12 AI Assistance Disclosure.** Content was developed with the assistance of AI systems (including large language models). The author used AI tools as research instruments. AI-generated content has been reviewed, validated, edited, and curated by the human author.
 
@@ -103,9 +103,9 @@
 
 **§16 No Professional Service.** No content constitutes a professional service, consulting engagement, coaching service, training program, or workshop offering. Open-access research, not a service.
 
-**§17 No Offer.** No content constitutes a commercial offer, business proposal, service offering, product launch, or sales pitch. Research publication, not commercial communication.
+**§17 No Offer.** No content constitutes a commercial offer, business proposal, service offering, product launch, or sales pitch. Research publication.
 
-**§18 No Commercial Product.** The Neomanitai framework is not a commercial product. Not software for sale, not a platform, not a tool, not an application, and not a service for sale. Published academic research framework under Creative Commons license.
+**§18 Research framework.** The Neomanitai framework is a published academic research framework under Creative Commons license.
 
 **§19 Empirical Claims Subject to Peer Review.** All empirical claims, research hypotheses, and proposed frameworks represent the current state of research. They are formulated as testable, falsifiable propositions not peer-reviewed (author-developed), replication, revision, and potential refutation. No claim of absolute truth, completeness, or finality.
 

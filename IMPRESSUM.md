@@ -18,7 +18,7 @@ Andreas Ehstand (Anschrift wie oben)
 
 ## Einordnung
 
-Private wissenschaftliche Forschungspublikation. Kein Handelsregister-Eintrag. Keine Umsatzsteuer-Identifikationsnummer. Keine gewerbliche Tätigkeit.
+Wissenschaftliche Forschungspublikation. Kein Handelsregister-Eintrag. Keine Umsatzsteuer-Identifikationsnummer.
 
 ## Jurisdiction
 
@@ -30,7 +30,7 @@ Sämtliche Inhalte dieses Repositorys stehen — sofern nicht anders gekennzeich
 
 ## Verbraucherstreitbeilegung
 
-Da keine gewerbliche Tätigkeit vorliegt, ist der Diensteanbieter nicht bereit und nicht verpflichtet, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen (§ 36 VSBG).
+Der Diensteanbieter ist nicht bereit und nicht verpflichtet, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen (§ 36 VSBG).
 
 Hinweis gemäß Art. 14 Abs. 1 ODR-VO: Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung bereit: https://ec.europa.eu/consumers/odr/
 

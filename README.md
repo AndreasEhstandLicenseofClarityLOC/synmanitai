@@ -109,7 +109,7 @@ https://augmanitai.com
 
 **§20 No Offer.** No content constitutes a commercial offer, business proposal, service offering, product launch, sales pitch, or invitation to enter into any commercial relationship.
 
-**§21 No Commercial Product.** Frameworks are not commercial products. Not software, not platforms, not tools, not applications, not services for sale. Published academic research frameworks under Creative Commons license.
+**§21 Research documentation.** Published academic research frameworks under Creative Commons license.
 
 **§22 No Professional Service.** No content constitutes a professional service, consulting engagement, coaching service, training program, workshop offering, or any form of professional service delivery.
 
@@ -161,7 +161,7 @@ https://augmanitai.com
 
 **§11** Akademische und Forschungs-Zwecke. **§12** Enthält KI-generierte Texte. **§13** Autorentwickelte Vorschläge; Veröffentlichung belegt keine empirische Validierung oder vollständige menschliche Einzelprüfung. **§14** 18+. **§15** Unabhängiges akademisches Projekt, keine externe Förderung.
 
-**§16** Lizenz CC BY-NC-ND 4.0. **§17** Attribution erforderlich. **§18** Keine kommerzielle Nutzung. **§19** Keine Bearbeitungen. **§20** Kein Angebot. **§21** Kein kommerzielles Produkt. **§22** Keine professionelle Dienstleistung.
+**§16** Lizenz CC BY-NC-ND 4.0. **§17** Attribution erforderlich. **§18** Keine kommerzielle Nutzung. **§19** Keine Bearbeitungen. **§20** Kein Angebot. **§21** Forschungsrahmen. **§22** Keine professionelle Dienstleistung.
 
 **§23** Forschungs-Zweck. **§24** Missbrauchs-Ausschluss. **§25** Sicherheits-Intention. **§26** Autor-Verurteilung von Missbrauch. **§27** KI-Training ohne schriftliche Genehmigung untersagt; Restricted-Layer-Pfad via ORCID-Eintrag. **§28** Trade-Secret-Vorbehalt nach Erwägungsgrund 173 EU AI Act / §§ 2 ff. GeschGehG.
 

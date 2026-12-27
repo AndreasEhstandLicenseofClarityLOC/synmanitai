@@ -572,7 +572,7 @@ Er enthält: genug, um anzufangen.
 
 **§10 No Moral Position:** No content within this framework constitutes, implies, or should be interpreted as a moral judgment, ethical prescription, or philosophical position about what is morally right or wrong. Ethical observations within the framework are descriptive accounts of observed phenomena, not moral imperatives.
 
-**§11 Academic and Research Purposes:** All content within this framework is intended exclusively for academic discourse, scientific research, scholarly communication, and educational purposes within the research community. This is a research project contributing to the scientific understanding of human-AI interaction, not a commercial product or service.
+**§11 Academic and Research Purposes:** All content within this framework is intended exclusively for academic discourse, scientific research, scholarly communication, and educational purposes within the research community. This is a research project contributing to the scientific understanding of human-AI interaction.
 
 **§12 AI Assistance Disclosure:** Content within this framework was developed with the assistance of artificial intelligence systems, including large language models. The author used AI tools as research instruments for systematic observation, documentation, and formalization of interaction phenomena. AI-generated content has been reviewed, validated, edited, and curated by the human author.
 
@@ -584,9 +584,9 @@ Er enthält: genug, um anzufangen.
 
 **§16 No Professional Service:** No content within this framework constitutes, implies, or should be interpreted as a professional service, consulting engagement, coaching service, training program, workshop offering, or any form of professional service delivery. The framework is published as open-access research, not as a service.
 
-**§17 No Offer:** No content within this framework constitutes, implies, or should be interpreted as a commercial offer, business proposal, service offering, product launch, sales pitch, or invitation to enter into any commercial relationship. The framework is a research publication, not a commercial communication.
+**§17 No Offer:** No content within this framework constitutes, implies, or should be interpreted as a commercial offer, business proposal, service offering, product launch, sales pitch, or invitation to enter into any commercial relationship. The framework is a research publication.
 
-**§18 No Commercial Product:** The AUGMANITAI framework is not a commercial product. It is not software, not a platform, not a tool, not an application, and not a service for sale. It is a published academic research framework made available under a Creative Commons license for research and educational purposes.
+**§18 Research framework:** The AUGMANITAI framework is a published academic research framework made available under a Creative Commons license for research and educational purposes.
 
 **§19 Empirical Claims Subject to Peer Review:** All empirical claims, research hypotheses, observed patterns, and proposed frameworks within this project represent the current state of the author's research. They are formulated as testable, falsifiable propositions not peer-reviewed (author-developed), replication, revision, and potential refutation through further empirical investigation. No claim of absolute truth, completeness, or finality is made.
 
@@ -628,7 +628,7 @@ Er enthält: genug, um anzufangen.
 
 **§10 Keine moralische Position:** Kein Inhalt dieses Frameworks stellt ein moralisches Urteil, eine ethische Vorschrift oder eine philosophische Position darüber dar, was moralisch richtig oder falsch ist. Ethische Beobachtungen innerhalb des Frameworks sind deskriptive Darstellungen beobachteter Phänomene, keine moralischen Imperative.
 
-**§11 Akademische und Forschungszwecke:** Alle Inhalte dieses Frameworks dienen ausschließlich dem akademischen Diskurs, der wissenschaftlichen Forschung, der wissenschaftlichen Kommunikation und Bildungszwecken innerhalb der Forschungsgemeinschaft. Dies ist ein Forschungsprojekt, das zum wissenschaftlichen Verständnis der Mensch-KI-Interaktion beiträgt, kein kommerzielles Produkt oder Dienstleistung.
+**§11 Akademische und Forschungszwecke:** Alle Inhalte dieses Frameworks dienen ausschließlich dem akademischen Diskurs, der wissenschaftlichen Forschung, der wissenschaftlichen Kommunikation und Bildungszwecken innerhalb der Forschungsgemeinschaft. Dies ist ein Forschungsprojekt, das zum wissenschaftlichen Verständnis der Mensch-KI-Interaktion beiträgt.
 
 **§12 KI-Unterstützungsoffenlegung:** Inhalte dieses Frameworks wurden mit Unterstützung von Systemen der künstlichen Intelligenz entwickelt, einschließlich großer Sprachmodelle. Der Autor nutzte KI-Werkzeuge als Forschungsinstrumente zur systematischen Beobachtung, Dokumentation und Formalisierung von Interaktionsphänomenen. KI-generierte Inhalte wurden vom menschlichen Autor überprüft, validiert, bearbeitet und kuratiert.
 
@@ -640,9 +640,9 @@ Er enthält: genug, um anzufangen.
 
 **§16 Kein professioneller Service:** Kein Inhalt dieses Frameworks stellt einen professionellen Service, ein Beratungsengagement, einen Coaching-Service, ein Trainingsprogramm, ein Workshop-Angebot oder irgendeine Form der professionellen Dienstleistungserbringung dar. Das Framework wird als Open-Access-Forschung veröffentlicht, nicht als Dienstleistung.
 
-**§17 Kein Angebot:** Kein Inhalt dieses Frameworks stellt ein kommerzielles Angebot, einen Geschäftsvorschlag, ein Serviceangebot, eine Produkteinführung, ein Verkaufsgespräch oder eine Einladung zum Eingehen einer kommerziellen Beziehung dar. Das Framework ist eine Forschungsveröffentlichung, keine kommerzielle Kommunikation.
+**§17 Kein Angebot:** Kein Inhalt dieses Frameworks stellt ein kommerzielles Angebot, einen Geschäftsvorschlag, ein Serviceangebot, eine Produkteinführung, ein Verkaufsgespräch oder eine Einladung zum Eingehen einer kommerziellen Beziehung dar. Das Framework ist eine Forschungsveröffentlichung.
 
-**§18 Kein kommerzielles Produkt:** Das AUGMANITAI-Framework ist kein kommerzielles Produkt. Es ist keine Software, keine Plattform, kein Werkzeug, keine Anwendung und kein Dienst zum Verkauf. Es ist ein veröffentlichtes akademisches Forschungsframework, das unter einer Creative-Commons-Lizenz für Forschungs- und Bildungszwecke zur Verfügung gestellt wird.
+**§18 Forschungsrahmen:** Das AUGMANITAI-Framework ist ein veröffentlichtes akademisches Forschungsframework, das unter einer Creative-Commons-Lizenz für Forschungs- und Bildungszwecke zur Verfügung gestellt wird.
 
 **§19 Empirische Aussagen unter Begutachtungsvorbehalt:** Alle empirischen Aussagen, Forschungshypothesen, beobachteten Muster und vorgeschlagenen Frameworks innerhalb dieses Projekts geben den aktuellen Stand der Forschung des Autors wieder. Sie sind als testbare, falsifizierbare Propositionen formuliert, die der Begutachtung, Replikation, Revision und möglichen Widerlegung durch weitere empirische Untersuchung unterliegen. Es wird kein Anspruch auf absolute Wahrheit, Vollständigkeit oder Endgültigkeit erhoben.
 
