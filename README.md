@@ -95,7 +95,7 @@ https://augmanitai.com
 
 **§14 Age Restriction (18+).** All content is intended for users 18 years or older.
 
-**§15 Independent Academic Project.** Independent academic research project. Not affiliated with, endorsed by, or sponsored by any university, corporation, government agency, or other institution unless explicitly stated otherwise. No external funding, no sponsorship, no commissioned research. Non-peer-reviewed working-paper status.
+**§15 Independent Academic Project.** Independent academic research project. Not affiliated with, endorsed by, or sponsored by any university, corporation, government agency, or other institution unless explicitly stated otherwise. No external funding, no sponsorship, no commissioned research. Published as a working paper.
 
 ### EN — License / IP / Commercial position (§16–§22)
 
@@ -129,7 +129,7 @@ https://augmanitai.com
 
 ### EN — Epistemic position (§29–§35)
 
-**§29 Empirical Claims Subject to Peer Review.** All empirical claims, research hypotheses, observed patterns, and proposed frameworks represent the current state of the author's research, formulated as testable, falsifiable propositions not peer-reviewed (author-developed), replication, revision, and potential refutation.
+**§29 Empirical Claims Subject to Peer Review.** All empirical claims, research hypotheses, observed patterns, and proposed frameworks represent the current state of the author's research, formulated as testable, falsifiable propositions open to independent testing, replication, revision, and potential refutation.
 
 **§30 Re-Contextualization, Not Original-Priority Claim.** Terms may share lexical roots with established public-domain terminology (sport-science performance-factor analysis, mathematical algorithms, engineering practices, generic scientific terms). Such surface-level lexical overlap does NOT constitute a claim of original-priority origination over those public-domain concepts. The framework re-contextualizes observable phenomena; underlying public-domain concepts remain attributable to their original communities of practice. No term constitutes architectural specification, system-design requirement, or implementation guidance for any technical system.
 

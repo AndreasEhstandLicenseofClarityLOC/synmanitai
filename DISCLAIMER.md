@@ -107,7 +107,7 @@
 
 **§18 Research framework.** The Neomanitai framework is a published academic research framework under Creative Commons license.
 
-**§19 Empirical Claims Subject to Peer Review.** All empirical claims, research hypotheses, and proposed frameworks represent the current state of research. They are formulated as testable, falsifiable propositions not peer-reviewed (author-developed), replication, revision, and potential refutation. No claim of absolute truth, completeness, or finality.
+**§19 Empirical Claims Subject to Peer Review.** All empirical claims, research hypotheses, and proposed frameworks represent the current state of research. They are formulated as testable, falsifiable propositions open to independent testing, replication, revision, and potential refutation. No claim of absolute truth, completeness, or finality.
 
 **§20 Rights Reserved for Future Changes.** The author reserves all rights regarding future modifications, updates, extensions, corrections, retractions, versioning, or discontinuation. This collection is a living research resource and will be continuously expanded. Published versions remain accessible under their respective references.
 
